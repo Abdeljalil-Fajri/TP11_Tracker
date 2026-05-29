@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LocationTracker</string>
+    <string name="waiting">Waiting for GPS signal...</string>
+    <string name="permission_required">Location permission is required</string>
+    <string name="send_success">Location sent successfully</string>
+    <string name="send_error">Failed to send location</string>
+    <string name="provider_enabled">Provider enabled: %s</string>
+    <string name="provider_disabled">Provider disabled: %s</string>
+    <string name="btn_send">Send Location Now</string>
+    <string name="btn_clear">Clear</string>
+    <string name="label_latitude">Latitude</string>
+    <string name="label_longitude">Longitude</string>
+    <string name="label_altitude">Altitude</string>
+    <string name="label_accuracy">Accuracy</string>
+    <string name="label_timestamp">Timestamp</string>
+    <string name="label_device">Device ID</string>
+    <string name="label_status">Status</string>
+    <string name="status_idle">Idle — tap Send to transmit</string>
+    <string name="status_sending">Sending to server...</string>
+    <string name="status_success">Saved to database</string>
+    <string name="status_error">Transmission error</string>
+</resources>
